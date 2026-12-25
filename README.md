@@ -76,7 +76,7 @@ that can help you, or make things trickier. The built-in **Guide** explains ever
 | 🏆 **Records** | High score, levels cleared and bricks popped, stored only on your phone. |
 | 🎵 **Chiptune music** | Original music and sounds, synthesised in the app. |
 | 🎮 **Simple controls** | Drag to move, tap to launch; keyboards and gamepads also work. |
-| 🌍 **2 languages** | English and German. |
+| 🌍 **52 languages** | From Arabic to Yoruba, including English, German, Spanish, French, Chinese, Hindi and Japanese. |
 
 ## 🔒 Privacy, in one sentence
 
