@@ -29,17 +29,21 @@
   <img src="images/screenshots/guide.png" alt="Guide screen explaining brick colours, specials and combos" width="49%">
 </p>
 
-## 💛 Why this game exists
+## 💛 A game from our family
 
-Bubble Ball is a family project. My kid and I love to **make games together**: dreaming
-up ideas, drawing what a level could look like, testing, laughing about bugs and playing
-again. Often the whole family joins in: the **nephews and cousins** bring their own ideas,
-play the newest version and tell us honestly what is fun and what is not.
+Hi, I'm Nico. The best moments with my daughter often happen when we **make something
+together**, and for us that is games. We sit side by side, try out ideas, and whatever
+makes us both laugh stays in the game. She is not just a player, she decides with me:
+which colour a brick should have, and whether a level is simply "too mean".
 
-That is how Bubble Ball came to be: a **colourful, fair brick-breaker** that we enjoy
-playing together, kids and grown-ups alike. And because children play it, one rule was
-clear from the start: **a game for children must not try to sell them anything.**
-No timers that push you to pay, no ads between levels, nothing to unlock with money.
+And it never stays with the two of us for long. As soon as there is a new version, the
+**nephews and cousins** want to play. They are the most honest testers I know: they
+tell me right away when something is boring, too hard or unfair, and they cheer just as
+loudly when it works. Their feedback has shaped Bubble Ball in many little ways.
+
+Because children are our very first players, one promise was easy to make:
+**a game for children must not try to sell them anything.** Every child who plays
+Bubble Ball should get exactly what ours get: a game that is just fun. That is why
 Bubble Ball has
 
 - **no advertising** of any kind,
@@ -89,10 +93,19 @@ Android's own device backup, if you have turned it on). The full privacy policy 
 
 ## 🇩🇪 Auf Deutsch
 
-Bubble Ball ist ein Familienprojekt: Mein Kind und ich **entwickeln gerne zusammen Spiele**,
-und oft machen auch die **Neffen und Cousins** mit: Sie bringen eigene Ideen ein, spielen
-die neueste Version und sagen ehrlich, was Spaß macht und was nicht. Weil Kinder mitspielen,
-gilt von Anfang an: **Ein Spiel für Kinder darf ihnen nichts verkaufen wollen.**
+Hallo, ich bin Nico. Die schönsten Momente mit meiner Tochter erleben wir oft, wenn wir
+**zusammen etwas erschaffen**, und bei uns sind das Spiele. Wir sitzen nebeneinander,
+probieren Ideen aus, und was uns beide zum Lachen bringt, bleibt im Spiel. Sie spielt
+nicht nur, sie entscheidet mit: welche Farbe ein Stein bekommt und ob ein Level einfach
+„zu gemein“ ist.
+
+Lange bleibt es nie bei uns beiden. Sobald es eine neue Version gibt, wollen die
+**Neffen und Cousins** spielen. Sie sind die ehrlichsten Tester, die ich kenne:
+Sie sagen sofort, wenn etwas langweilig, zu schwer oder unfair ist, und sie jubeln
+genauso laut, wenn es klappt. Ihr ehrliches Feedback steckt in vielen kleinen Details von Bubble Ball.
+
+Weil Kinder unsere allerersten Spieler sind, war ein Versprechen leicht:
+**Ein Spiel für Kinder darf ihnen nichts verkaufen wollen.**
 
 Bubble Ball ist ein bunter, fairer Brick-Breaker: Lass den Ball mit deinem
 Seifenblasen-Schläger abprallen und bring alle Steine zum Platzen. 100 Level,
