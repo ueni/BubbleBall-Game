@@ -31,9 +31,16 @@
 
 ## 💛 Why this game exists
 
-Bubble Ball is meant to be a **colourful, fair brick-breaker** that is simply fun to play,
-for kids and grown-ups alike. No timers that push you to pay, no ads between levels,
-nothing to unlock with money. Bubble Ball has
+Bubble Ball is a family project. My kid and I love to **make games together**: dreaming
+up ideas, drawing what a level could look like, testing, laughing about bugs and playing
+again. Often the whole family joins in: the **nephews and cousins** bring their own ideas,
+play the newest version and tell us honestly what is fun and what is not.
+
+That is how Bubble Ball came to be: a **colourful, fair brick-breaker** that we enjoy
+playing together, kids and grown-ups alike. And because children play it, one rule was
+clear from the start: **a game for children must not try to sell them anything.**
+No timers that push you to pay, no ads between levels, nothing to unlock with money.
+Bubble Ball has
 
 - **no advertising** of any kind,
 - **no in-app purchases, coins, loot boxes or "premium" upgrades**,
@@ -81,6 +88,11 @@ Android's own device backup, if you have turned it on). The full privacy policy 
 - No internet connection needed
 
 ## 🇩🇪 Auf Deutsch
+
+Bubble Ball ist ein Familienprojekt: Mein Kind und ich **entwickeln gerne zusammen Spiele**,
+und oft machen auch die **Neffen und Cousins** mit: Sie bringen eigene Ideen ein, spielen
+die neueste Version und sagen ehrlich, was Spaß macht und was nicht. Weil Kinder mitspielen,
+gilt von Anfang an: **Ein Spiel für Kinder darf ihnen nichts verkaufen wollen.**
 
 Bubble Ball ist ein bunter, fairer Brick-Breaker: Lass den Ball mit deinem
 Seifenblasen-Schläger abprallen und bring alle Steine zum Platzen. 100 Level,
