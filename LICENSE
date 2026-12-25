@@ -1,0 +1,115 @@
+Bubble Ball – Proprietary Licence
+Copyright (c) 2026 Nico Ueberfeldt. All rights reserved.
+
+English
+=======
+
+1. Scope
+   This licence covers the Bubble Ball app for Android (package
+   de.ueberfeldt.bubbleball), including its code, graphics, music and sounds
+   (the "App"), and the content of this repository: texts, images and logos
+   (the "Materials").
+
+2. Proprietary software
+   The App is closed-source, proprietary software. It is not open source, and no
+   source code is published. This repository does not contain the App's source code.
+
+3. Licence to use the App
+   On buying the App through Google Play, you receive a personal, non-exclusive,
+   non-transferable, non-sublicensable licence to install and use the App on
+   devices linked to the Google account used for the purchase, as far as Google
+   Play allows, for private, non-commercial purposes. The Terms of Service
+   (SERVICE.md) also apply.
+
+4. Restrictions
+   Unless the law expressly allows it, you may not:
+   a) copy, sell, rent, lend, sublicense or otherwise distribute the App or the
+      Materials, in whole or in part;
+   b) decompile, disassemble, reverse-engineer or modify the App, or create
+      derivative works from it;
+   c) remove or change copyright notices or licence information;
+   d) use the App, its graphics, music or the name "Bubble Ball" for other
+      products or services.
+
+5. The Materials in this repository
+   You may view the Materials and link to this repository. Any other use, in
+   particular copying, changing or republishing texts or images, requires the
+   prior written permission of the copyright holder. Short quotations and links
+   for reviews or news reports are allowed with attribution.
+
+6. Third-party components
+   The App contains no third-party libraries. Licence notes are shown in the
+   App under Settings › Licenses.
+
+7. Statutory rights
+   Rights that cannot be excluded by contract (for example under sections
+   69d and 69e of the German Copyright Act, UrhG) remain unaffected.
+
+8. Termination
+   The licence ends automatically if you breach these terms. You must then delete
+   the App.
+
+9. Governing law
+   German law applies, excluding the UN Convention on Contracts for the
+   International Sale of Goods (CISG). Consumers keep the protection of mandatory
+   provisions of the law of their country of residence.
+
+Permission requests: https://github.com/ueni/BubbleBall-Game/issues
+
+
+Deutsch
+=======
+
+1. Gegenstand
+   Diese Lizenz gilt für die App Bubble Ball für Android (Paket
+   de.ueberfeldt.bubbleball) einschließlich Code, Grafiken, Musik und Klängen
+   (die „App“) sowie für die Inhalte dieses Repositorys: Texte, Bilder und Logos
+   (die „Materialien“).
+
+2. Proprietäre Software
+   Die App ist proprietäre Closed-Source-Software. Sie ist keine Open-Source-
+   Software, und ihr Quellcode wird nicht veröffentlicht. Dieses Repository
+   enthält nicht den Quellcode der App.
+
+3. Nutzungsrecht an der App
+   Mit dem Kauf über Google Play erhältst du ein persönliches, einfaches, nicht
+   übertragbares und nicht unterlizenzierbares Recht, die App auf den Geräten des
+   für den Kauf verwendeten Google-Kontos, soweit Google Play es erlaubt, für
+   private, nicht-kommerzielle Zwecke zu installieren und zu nutzen. Ergänzend
+   gelten die Nutzungsbedingungen (SERVICE.md).
+
+4. Einschränkungen
+   Soweit das Gesetz es nicht ausdrücklich erlaubt, ist es nicht gestattet,
+   a) die App oder die Materialien ganz oder teilweise zu vervielfältigen, zu
+      verkaufen, zu vermieten, zu verleihen, unterzulizenzieren oder anderweitig
+      zu verbreiten;
+   b) die App zu dekompilieren, zu disassemblieren, zurückzuentwickeln, zu
+      verändern oder abgeleitete Werke daraus zu erstellen;
+   c) Urheberrechtsvermerke oder Lizenzhinweise zu entfernen oder zu ändern;
+   d) die App, ihre Grafiken, Musik oder den Namen „Bubble Ball“ für andere
+      Produkte oder Dienste zu verwenden.
+
+5. Materialien in diesem Repository
+   Du darfst die Materialien ansehen und auf dieses Repository verlinken. Jede
+   andere Nutzung, insbesondere das Kopieren, Verändern oder erneute
+   Veröffentlichen von Texten oder Bildern, bedarf der vorherigen schriftlichen
+   Zustimmung des Rechteinhabers. Kurze Zitate und Links für Rezensionen oder
+   Berichte sind mit Quellenangabe erlaubt.
+
+6. Komponenten Dritter
+   Die App enthält keine Bibliotheken Dritter. Lizenzhinweise stehen in der App
+   unter Einstellungen › Lizenzen.
+
+7. Gesetzliche Rechte
+   Rechte, die vertraglich nicht ausgeschlossen werden können (z. B. nach
+   §§ 69d, 69e UrhG), bleiben unberührt.
+
+8. Beendigung
+   Die Lizenz endet automatisch bei einem Verstoß gegen diese Bedingungen. Die
+   App ist dann zu löschen.
+
+9. Anwendbares Recht
+   Es gilt deutsches Recht unter Ausschluss des UN-Kaufrechts. Verbrauchern
+   bleibt der Schutz zwingender Vorschriften ihres Wohnsitzlandes erhalten.
+
+Anfragen zur Nutzung: https://github.com/ueni/BubbleBall-Game/issues
